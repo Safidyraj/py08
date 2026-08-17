@@ -1,0 +1,16 @@
+[tool.poetry]
+package-mode = false
+
+[project]
+name = "ex1"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "safiraja"}
+]
+requires-python = ">=3.10.11"
+dependencies = [
+    "matplotlib (>=3.5.0)",
+    "numpy (>=1.25.0)",
+    "pandas (>=2.1.0)",
+]
